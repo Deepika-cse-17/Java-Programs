@@ -1,4 +1,4 @@
-// palindrome
+// palindrome Integer
 class main{
 public boolean isPalindrome(int n){
    n=Math.abs(n);
